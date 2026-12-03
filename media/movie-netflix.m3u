@@ -1,8 +1,14 @@
 #EXTM3U url-tvg="http://epg.51zmt.top:8000/e.xml"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/6btMOewTuFeZwmGM7VEVEqiCRTn.jpg" tvg-name="駝背敲鐘人：巴黎靈魂" group-title="2026",駝背敲鐘人：巴黎靈魂
+https://play.dyttzyv.com/20261201/35708_0990a0c0/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/ifnhRTMLWGkSx5e6fykuL8yeM1V.jpg" tvg-name="童話繼姊妹" group-title="2026",童話繼姊妹
+https://play.dyttzyv.com/20261121/34943_9e10e59f/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/kyjjzPqMVlGo2BggtyetZgGBRkw.jpg" tvg-name="守護你，遇見愛" group-title="2026",守護你，遇見愛
 https://play.dyttzyv.com/20261119/34765_ff08c7b6/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/i2T0uBFPJ59kj1oaMrh8ck6gGWL.jpg" tvg-name="心鄉迷蹤" group-title="2026",心鄉迷蹤
 https://play.phimgood.com/20261115/34492_dcf05231/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/tgVo3UFm6xz1yQ6yeqjkBaNWavw.jpg" tvg-name="逝去的孩子" group-title="2026",逝去的孩子
+https://play.dyttzyv.com/20261201/35695_cc11d15b/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/7iMuYJgP2xwaqDxCUKcScaohrft.jpg" tvg-name="艾倫" group-title="2026",艾倫
 https://play.phimgood.com/20261113/34225_0febd888/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/xqYb7XSptLwd4FsXtYwl5smXBNe.jpg" tvg-name="交換身分過聖誕" group-title="2026",交換身分過聖誕
@@ -17,6 +23,8 @@ https://play.phimgood.com/20261106/33678_c0c0d016/index.m3u8
 https://play.phimgood.com/20261031/33422_4100a058/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mfSdUGDbR6RzbnPhWQ9h97R8oXE.jpg" tvg-name="我們好一點" group-title="2026",我們好一點
 https://play.phimgood.com/20261031/33430_ecf63486/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/kfZDwTHtUkJ4J7nlGZkXl2HZejA.jpg" tvg-name="蚊子盃：最後一役" group-title="2026",蚊子盃：最後一役
+https://play.dyttzyv.com/20261128/35513_65086f9d/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/ucdoFmKmxjGUr2iTM576UcFgEW8.jpg" tvg-name="抗擊颶風" group-title="2026",抗擊颶風
 https://play.phimgood.com/20261026/33161_2511e300/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/dMJKqMIvgToRBcIXCAdbfV06MeL.jpg" tvg-name="失控長夜" group-title="2026",失控長夜
