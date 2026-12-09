@@ -135,6 +135,12 @@ http://192.168.1.249:5053/movie/vod85838-000000M001.m3u8
 http://192.168.1.249:5053/drama/vod86685-000008M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/85823-000000-748318.jpg" tvg-name="末日獵殺令" group-title="2026",末日獵殺令
 http://192.168.1.249:5053/movie/vod85823-000000M001.m3u8
+#EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/86156-000000-760503.jpg" tvg-name="蒼穹之聲" group-title="2026",蒼穹之聲
+http://192.168.1.249:5053/movie/vod86156-000000M001.m3u8
+#EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/86908-000000-762855.jpg" tvg-name="偶然回来的一天" group-title="2026",偶然回来的一天
+http://192.168.1.249:5053/drama/vod86908-000001M001.m3u8
+#EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/86780-000000-760517.jpg" tvg-name="庶女" group-title="2026",庶女
+http://192.168.1.249:5053/drama/vod86780-000002M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/76555-000000-658484.jpg" tvg-name="佔有姜西" group-title="2025",佔有姜西
 http://192.168.1.249:5053/drama/vod76555-000001M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/76398-000000-657622.jpg" tvg-name="180天重啟計劃" group-title="2025",180天重啟計劃
@@ -1139,6 +1145,8 @@ http://192.168.1.249:5053/movie/vod85827-000000M001.m3u8
 http://192.168.1.249:5053/movie/vod85832-000000M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/86195-000000-751837.jpg" tvg-name="約見波布" group-title="2024",約見波布
 http://192.168.1.249:5053/movie/vod86195-000000M001.m3u8
+#EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/81537-000000-715293.jpg" tvg-name="鋼琴家們的秘密鍊金術" group-title="2024",鋼琴家們的秘密鍊金術
+http://192.168.1.249:5053/movie/vod81537-000000M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/71684-000000-618266.jpg" tvg-name="拯救嫌疑人" group-title="2023",拯救嫌疑人
 http://192.168.1.249:5053/movie/vod71684-000000M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/62350-000000-546665.jpg" tvg-name="天堂幻影" group-title="2023",天堂幻影
@@ -1793,6 +1801,8 @@ http://192.168.1.249:5053/movie/vod86194-000000M001.m3u8
 http://192.168.1.249:5053/movie/vod85837-000000M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/85839-000000-748301.jpg" tvg-name="逃離奪命島" group-title="2023",逃離奪命島
 http://192.168.1.249:5053/movie/vod85839-000000M001.m3u8
+#EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/85824-000000-748317.jpg" tvg-name="荒野聖裁" group-title="2023",荒野聖裁
+http://192.168.1.249:5053/movie/vod85824-000000M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/66961-000000-581652.jpg" tvg-name="槍神趙子龍" group-title="2022",槍神趙子龍
 http://192.168.1.249:5053/movie/vod66961-000000M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/66959-000000-581914.jpg" tvg-name="七剑降魔传" group-title="2022",七剑降魔传
@@ -2337,6 +2347,8 @@ http://192.168.1.249:5053/movie/vod84683-000000M001.m3u8
 http://192.168.1.249:5053/movie/vod60868-000000M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/60867-000000-531747.jpg" tvg-name="浪女伸展台" group-title="2022",浪女伸展台
 http://192.168.1.249:5053/movie/vod60867-000000M001.m3u8
+#EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/86284-000000-753598.jpg" tvg-name="邊境迷途" group-title="2022",邊境迷途
+http://192.168.1.249:5053/movie/vod86284-000000M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/60231-000000-526396.jpg" tvg-name="宮心計" group-title="2021",宮心計
 http://192.168.1.249:5053/movie/vod60231-000000M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/57847-000000-510144.jpg" tvg-name="尋人啟弒" group-title="2021",尋人啟弒
@@ -2795,6 +2807,8 @@ http://192.168.1.249:5053//vod58636-000000M001.m3u8
 http://192.168.1.249:5053/movie/vod53345-000000M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/59042-000000-519789.jpg" tvg-name="士兵與軍官" group-title="2021",士兵與軍官
 http://192.168.1.249:5053/movie/vod59042-000000M001.m3u8
+#EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/56757-000000-503033.jpg" tvg-name="好好說再見" group-title="2021",好好說再見
+http://192.168.1.249:5053/movie/vod56757-000000M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/71689-000000-618271.jpg" tvg-name="我的性愛玩偶" group-title="2020",我的性愛玩偶
 http://192.168.1.249:5053/movie/vod71689-000000M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/75099-000000-647694.jpg" tvg-name="消失的75天" group-title="2020",消失的75天
@@ -3783,6 +3797,8 @@ http://192.168.1.249:5053/movie/vod42637-000000M001.m3u8
 http://192.168.1.249:5053/movie/vod42638-000000M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/38930-000000-292874.jpg" tvg-name="愛上觸不到的你" group-title="2019",愛上觸不到的你
 http://192.168.1.249:5053/movie/vod38930-000000M001.m3u8
+#EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/49590-000000-449440.jpg" tvg-name="菜鳥衝浪日記" group-title="2019",菜鳥衝浪日記
+http://192.168.1.249:5053/movie/vod49590-000000M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/71062-000000-612147.jpg" tvg-name="古墓獸影" group-title="2018",古墓獸影
 http://192.168.1.249:5053/movie/vod71062-000000M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/40277-000000-307224.jpg" tvg-name="人生消極掰" group-title="2018",人生消極掰
@@ -5639,6 +5655,8 @@ http://192.168.1.249:5053/movie/vod66953-000000M001.m3u8
 http://192.168.1.249:5053/movie/vod55930-000000M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/8780-000000-021118.jpg" tvg-name="蠟筆小新-雲黑齋的野心" group-title="1995",蠟筆小新-雲黑齋的野心
 http://192.168.1.249:5053//vod8780-000000M001.m3u8
+#EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/86500-000000-756249.jpg" tvg-name="攻殼機動隊" group-title="1995",攻殼機動隊
+http://192.168.1.249:5053/movie/vod86500-000000M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/13048-000000-628152.jpg" tvg-name="唐伯虎點秋香" group-title="1993",唐伯虎點秋香
 http://192.168.1.249:5053/movie/vod13048-000000M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/34803-000000-215937.jpg" tvg-name="至尊36計之偷天換日" group-title="1993",至尊36計之偷天換日
@@ -6109,3 +6127,5 @@ http://192.168.1.249:5053/show/vod85988-000008M001.m3u8
 http://192.168.1.249:5053/show/vod80553-000008M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/86663-000000-757433.jpg" tvg-name="壹煮成名" group-title="0",壹煮成名
 http://192.168.1.249:5053/show/vod86663-000010M001.m3u8
+#EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/86008-000000-750333.jpg" tvg-name="百战大胜利" group-title="0",百战大胜利
+http://192.168.1.249:5053/show/vod86008-000020M001.m3u8
