@@ -141,6 +141,10 @@ http://192.168.1.249:5053/movie/vod86156-000000M001.m3u8
 http://192.168.1.249:5053/drama/vod86908-000001M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/86780-000000-760517.jpg" tvg-name="庶女" group-title="2026",庶女
 http://192.168.1.249:5053/drama/vod86780-000002M001.m3u8
+#EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/86945-000000-764218.jpg" tvg-name="月隐传说" group-title="2026",月隐传说
+http://192.168.1.249:5053/drama/vod86945-000005M001.m3u8
+#EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/86883-000000-762181.jpg" tvg-name="她似巫山" group-title="2026",她似巫山
+http://192.168.1.249:5053/drama/vod86883-000008M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/76555-000000-658484.jpg" tvg-name="佔有姜西" group-title="2025",佔有姜西
 http://192.168.1.249:5053/drama/vod76555-000001M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/76398-000000-657622.jpg" tvg-name="180天重啟計劃" group-title="2025",180天重啟計劃
@@ -497,6 +501,8 @@ http://192.168.1.249:5053/movie/vod82102-000000M001.m3u8
 http://192.168.1.249:5053/movie/vod85593-000000M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/86197-000000-751834.jpg" tvg-name="新來的小朋友" group-title="2025",新來的小朋友
 http://192.168.1.249:5053/movie/vod86197-000000M001.m3u8
+#EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/86274-000000-753419.jpg" tvg-name="豬弒不吉" group-title="2025",豬弒不吉
+http://192.168.1.249:5053/movie/vod86274-000000M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/74681-000000-642724.jpg" tvg-name="看到靈魂的那隻眼 師公" group-title="2024",看到靈魂的那隻眼 師公
 http://192.168.1.249:5053/movie/vod74681-000000M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/74682-000000-642725.jpg" tvg-name="間諜交鋒" group-title="2024",間諜交鋒
@@ -1147,6 +1153,14 @@ http://192.168.1.249:5053/movie/vod85832-000000M001.m3u8
 http://192.168.1.249:5053/movie/vod86195-000000M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/81537-000000-715293.jpg" tvg-name="鋼琴家們的秘密鍊金術" group-title="2024",鋼琴家們的秘密鍊金術
 http://192.168.1.249:5053/movie/vod81537-000000M001.m3u8
+#EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/86199-000000-751548.jpg" tvg-name="關於性" group-title="2024",關於性
+http://192.168.1.249:5053/movie/vod86199-000000M001.m3u8
+#EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/86200-000000-751546.jpg" tvg-name="關於愛" group-title="2024",關於愛
+http://192.168.1.249:5053/movie/vod86200-000000M001.m3u8
+#EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/86201-000000-751547.jpg" tvg-name="關於夢 (性與愛)" group-title="2024",關於夢 (性與愛)
+http://192.168.1.249:5053/movie/vod86201-000000M001.m3u8
+#EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/86196-000000-751835.jpg" tvg-name="卡夫卡最後的愛" group-title="2024",卡夫卡最後的愛
+http://192.168.1.249:5053/movie/vod86196-000000M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/71684-000000-618266.jpg" tvg-name="拯救嫌疑人" group-title="2023",拯救嫌疑人
 http://192.168.1.249:5053/movie/vod71684-000000M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/62350-000000-546665.jpg" tvg-name="天堂幻影" group-title="2023",天堂幻影

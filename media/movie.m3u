@@ -1,8 +1,14 @@
 #EXTM3U url-tvg="http://epg.51zmt.top:8000/e.xml"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/otf6KSuCRVil4ZkQfNuMd0gYnNF.jpg" tvg-name="以他之名" group-title="熱播",以他之名
+https://play.dyttzyv.com/20261213/36674_29f30bce/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/1wKvphyZnAUqkW7mbh3DWm9zSH.jpg" tvg-name="鳥日子的小心願" group-title="熱播",鳥日子的小心願
+https://play.dyttzyv.com/20261213/36676_4d5b81fe/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/gxoL76u7JPmwbcz55zoLzN257x7.jpg" tvg-name="瘋狂畫廊主" group-title="熱播",瘋狂畫廊主
 https://play.dyttzyv.com/20261204/36031_61c0f06d/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/yUPJtwzix6OoZELIszimXF13Yvc.jpg" tvg-name="搶救聖誕劫" group-title="熱播",搶救聖誕劫
 https://play.dyttzyv.com/20261203/35899_5c964f28/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/2UOL88AhAiy7NMu1efZzQR7Wfao.jpg" tvg-name="雷岡恩：黑暗星城" group-title="熱播",雷岡恩：黑暗星城
+https://play.dyttzyv.com/20261220/37455_013aaa7c/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/6btMOewTuFeZwmGM7VEVEqiCRTn.jpg" tvg-name="駝背敲鐘人：巴黎靈魂" group-title="熱播",駝背敲鐘人：巴黎靈魂
 https://play.dyttzyv.com/20261201/35708_0990a0c0/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/1FMeu8gevo8SCnIaoNcf48nJDWz.jpg" tvg-name="海豹小子" group-title="熱播",海豹小子
@@ -13,6 +19,8 @@ https://play.dyttzyv.com/20261121/34943_9e10e59f/index.m3u8
 https://play.dyttzyv.com/20261113/34224_94ae7826/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg" tvg-name="案發現場" group-title="熱播",案發現場
 https://vip.dytt-love.com/20251014/41550_d1d35acf/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/kfX6p3wOg7P9bXQvPiiCATvlfwI.jpg" tvg-name="羅摩衍那：神起" group-title="熱播",羅摩衍那：神起
+https://vip.dytt-see.com/20261217/48780_d5f61adf/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/vpTNP6p8byWvgPhJn8ys2C4YycF.jpg" tvg-name="德利鎮故事" group-title="熱播",德利鎮故事
 https://play.dyttzyv.com/20261101/33446_0f45a49a/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/AjhWhX0FONW4dBb9OEhtG74aTwp.jpg" tvg-name="失控撞劫" group-title="熱播",失控撞劫
@@ -401,6 +409,8 @@ https://vip.dytt-luck.com/20250805/15241_a3149b45/index.m3u8
 https://vip.dytt-watch.com/20250916/3272_79514e88/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3ydpiu4AgHxUILM9jX11fiRDpkQ.jpg" tvg-name="怪獸與鄧不利多的秘密" group-title="熱播",怪獸與鄧不利多的秘密
 https://vip.dytt-film.com/20250226/9352_3d460f2a/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/qtSzr3bY8wP3lUDfTx2Qg5y5Qri.jpg" tvg-name="沙丘" group-title="熱播",沙丘
+https://vip.dytt-see.com/20261218/48922_b2eb0ba3/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/abNZhroLmKHi51Qs01VVxHcrwcZ.jpg" tvg-name="高玩殺手" group-title="熱播",高玩殺手
 https://vip.dytt-kan.com/20250606/323_bc6dc48b/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/q5dIdOQPsYtjR3fmsOswLbglHAE.jpg" tvg-name="核爆車諾比" group-title="熱播",核爆車諾比
@@ -421,6 +431,8 @@ https://play.phimgood.com/20260828/30590_f35841e0/index.m3u8
 https://vip.dytt-hot.com/20250213/71934_4b59f87d/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/xBmeylAGfdHifBQ41Wnylse6ffv.jpg" tvg-name="寶萊塢機器人之戀2.0" group-title="熱播",寶萊塢機器人之戀2.0
 https://vip.dytt-film.com/20250123/1746_442cde81/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/oK7IP8Yx4pTgZSFE8RD74pwlJtW.jpg" tvg-name="復仇者聯盟：無限之戰" group-title="熱播",復仇者聯盟：無限之戰
+https://vip.dytt-kan.com/20250615/739_df263d99/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/zRNsdArSV783sYgIcCRhJHNZWoe.jpg" tvg-name="可可夜總會" group-title="熱播",可可夜總會
 https://vip.dytt-hot.com/20250212/60968_61a6b5c2/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/bxw9tRRPZHIQ3vYOubS3DVfgnDo.jpg" tvg-name="The Stray" group-title="熱播",The Stray
@@ -443,6 +455,8 @@ https://vip.dytt-kan.com/20250615/738_217eedd1/index.m3u8
 https://vip.dytt-film.com/20250221/8263_854f1fb6/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/v4No8QxaT9Etim82GROHPwv0t9p.jpg" tvg-name="阿呆與阿瓜：賤招拆招" group-title="熱播",阿呆與阿瓜：賤招拆招
 https://vip.dytt-kan.com/20251008/7883_3f8e8bb5/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/7z0QoRia9Tknxe1R1vz7jwkzUrm.jpg" tvg-name="星際效應" group-title="熱播",星際效應
+https://vip.dytt-film.com/20250216/7088_504b7f66/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/77i7EBUyQKOUiZeYQ5tWDGQb0AI.jpg" tvg-name="失魂記憶" group-title="熱播",失魂記憶
 https://vip.dytt-kan.com/20250809/3353_8b9e7ab2/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/8yuF6DI17VzNMhiijmGW487NvcK.jpg" tvg-name="吸血鬼家庭屍篇" group-title="熱播",吸血鬼家庭屍篇
@@ -467,6 +481,8 @@ https://play.phimgood.com/20251118/26013_56a2285b/index.m3u8
 https://vip.dytt-film.com/20250218/7480_62ac9cd1/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mTMVJiFDh1C6etY2QaYWVCUF9xR.jpg" tvg-name="分居風暴" group-title="熱播",分居風暴
 https://vip.dytt-film.com/20250128/3232_12e08606/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/aBGVsKeDn5gtegkyajPGBHWev25.jpg" tvg-name="全面啟動" group-title="熱播",全面啟動
+https://vip.dytt-film.com/20250214/6806_da87cbc1/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/dRT7BFpN4KAexTvsZOqsw61ayP6.jpg" tvg-name="降世神通：最後的氣宗" group-title="熱播",降世神通：最後的氣宗
 https://vip.dytt-network.com/20260420/22908_c94bb1bb/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/bEXvRl6ZhoSbOsMBbHTIcKqXklP.jpg" tvg-name="西洋古董洋菓子店" group-title="熱播",西洋古董洋菓子店
@@ -899,6 +915,8 @@ https://vip.dytt-film.com/20250210/5848_f19c44d0/index.m3u8
 https://vip.dytt-film.com/20250206/5131_8744cf92/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/1PCbXfJSmrzn7hT6TiCqEnMXphy.jpg" tvg-name="蜘蛛人" group-title="Marvel",蜘蛛人
 https://vip.dytt-network.com/20260801/36961_a0a6d7cc/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/v5LqEDO9MM78v2gLknYPx2SHMnJ.jpg" tvg-name="蝙蝠俠：騎士殞落（二） 騎士征途" group-title="DC",蝙蝠俠：騎士殞落（二） 騎士征途
+https://play.dyttzyv.com/20261217/37037_5cc9ab68/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/8CVxezsk8HLHC28FDbEHEfh6pMU.jpg" tvg-name="泥面人" group-title="DC",泥面人
 https://svip.ryplay14.com/20261201/23986_12f12271/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/nN0MbX8D5HlTYztl3PDXkiQQLzf.jpg" tvg-name="蝙蝠俠：騎士隕落 第一部：騎士隕落" group-title="DC",蝙蝠俠：騎士隕落 第一部：騎士隕落
@@ -1015,12 +1033,22 @@ https://vip.dytt-film.com/20250308/11829_bdba33c9/index.m3u8
 https://vip.dytt-live.com/20250320/571_c9892a98/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/22l3gPcNeCVLkqkn6W0N1h8e70I.jpg" tvg-name="蝙蝠俠大顯神威" group-title="DC",蝙蝠俠大顯神威
 https://vip.dytt-film.com/20250311/12148_bd9b0b4f/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/rmUv8hfAhCdThEOWmkhqp8Iz8xb.jpg" tvg-name="生日不快樂" group-title="Netflix",生日不快樂
+https://player.yzzyvip-35.com/20261218/22413_ec6b45e6/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/yeejjq0swfwzg87k5cdh44TRdSk.jpg" tvg-name="叫我冠軍隊" group-title="Netflix",叫我冠軍隊
+https://play.dyttzyv.com/20261217/37038_c645af16/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/1wKvphyZnAUqkW7mbh3DWm9zSH.jpg" tvg-name="鳥日子的小心願" group-title="Netflix",鳥日子的小心願
+https://play.dyttzyv.com/20261213/36676_4d5b81fe/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/otf6KSuCRVil4ZkQfNuMd0gYnNF.jpg" tvg-name="以他之名" group-title="Netflix",以他之名
+https://play.dyttzyv.com/20261213/36674_29f30bce/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/gxoL76u7JPmwbcz55zoLzN257x7.jpg" tvg-name="瘋狂畫廊主" group-title="Netflix",瘋狂畫廊主
 https://play.dyttzyv.com/20261204/36031_61c0f06d/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/wWDf7exT80LnYkbHNWo6nwz6OoL.jpg" tvg-name="瘋了！我女友是女性主義者" group-title="Netflix",瘋了！我女友是女性主義者
 https://play.dyttzyv.com/20261204/36032_8ad87141/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/s0Pf3sI5cARluCYfW4wYSfZcg43.jpg" tvg-name="重返心動聖誕" group-title="Netflix",重返心動聖誕
 https://play.dyttzyv.com/20261203/35900_64f95163/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/2UOL88AhAiy7NMu1efZzQR7Wfao.jpg" tvg-name="雷岡恩：黑暗星城" group-title="Netflix",雷岡恩：黑暗星城
+https://play.dyttzyv.com/20261220/37455_013aaa7c/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/kL7T5fMXrZtly3FZRcHw3lsXK1m.jpg" tvg-name="枕邊秘密" group-title="Netflix",枕邊秘密
 https://play.dyttzyv.com/20261204/36033_a290c7b9/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/6btMOewTuFeZwmGM7VEVEqiCRTn.jpg" tvg-name="駝背敲鐘人：巴黎靈魂" group-title="Netflix",駝背敲鐘人：巴黎靈魂
@@ -1053,6 +1081,8 @@ https://play.dyttzyv.com/20261128/35513_65086f9d/index.m3u8
 https://play.phimgood.com/20261026/33161_2511e300/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/dMJKqMIvgToRBcIXCAdbfV06MeL.jpg" tvg-name="失控長夜" group-title="Netflix",失控長夜
 https://play.phimgood.com/20261026/33163_d6290b8d/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/ucdoFmKmxjGUr2iTM576UcFgEW8.jpg" tvg-name="生死風暴" group-title="Netflix",生死風暴
+https://vod.ffzy-bofang.com/20261215/5862_ecb287ff/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/1IwZW1Qk3hwdEVZtn7Er9oe9Jrb.jpg" tvg-name="人性本獸" group-title="Netflix",人性本獸
 https://play.phimgood.com/20261011/32389_81361e46/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/bPof2ZCsbjCJ6nPPqQPexAd4wfm.jpg" tvg-name="只要活下去" group-title="Netflix",只要活下去
@@ -1107,6 +1137,8 @@ https://play.phimgood.com/20260712/28875_bd74971a/index.m3u8
 https://play.phimgood.com/20260710/28813_f1a64a0e/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/m2ssTXvZ1YlbJ9HfqoDzl6wMklK.jpg" tvg-name="破浪救援" group-title="Netflix",破浪救援
 https://play.phimgood.com/20260718/29075_b025330e/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3z3gZ6faikQ81EM19zTX4lHfpwL.jpg" tvg-name="在浪中" group-title="Netflix",在浪中
+https://play.phimgood.com/20261106/33681_71f6e893/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/f29ZMTuw7YMJx8GuOZ2UtcIFA2j.jpg" tvg-name="天才少女福爾摩斯 3" group-title="Netflix",天才少女福爾摩斯 3
 https://svip.ryiplay18.com/20260702/7663_1539a8a7/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/7F3XaVBrMLRAbMadwM8A9MViQkA.jpg" tvg-name="真愛留聲" group-title="Netflix",真愛留聲
@@ -2129,6 +2161,8 @@ https://vip.dytt-kan.com/20250712/2411_ddeebdee/index.m3u8
 https://cdn6.ryplay6.com/20240823/4450_9d2895f4/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/jLF6sSq3h199IcP4eBlQ0fSkQMn.jpg" tvg-name="聖誕不快樂" group-title="Netflix",聖誕不快樂
 https://cdn6.ryplay6.com/20240823/4549_db423bf8/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/5KGPNFmtTHXBWCsXFkwluoFeb9L.jpg" tvg-name="七大罪：愛丁堡的恩怨 1" group-title="Netflix",七大罪：愛丁堡的恩怨 1
+https://player.yzzy37-play.vip/20261218/8563_91a575b3/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/y4LohOVRUtoL61E6jmenD0HE5uo.jpg" tvg-name="千金能買一家親" group-title="Netflix",千金能買一家親
 https://vip.dytt-kan.com/20250926/6392_3001ef25/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/8Q7Zxnxdn64nGrA1qklKNnFJ7QB.jpg" tvg-name="4大殺手：重出江湖" group-title="Netflix",4大殺手：重出江湖
@@ -4115,103 +4149,103 @@ https://pkj99.github.io/demo/m3u8/4gtv/福爾摩斯二世.1924.4gtv.m3u8
 https://pkj99.github.io/demo/m3u8/4gtv/孤兒流浪記.1921.4gtv.m3u8
 #EXTINF:-1 tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Production/VOD_M/202403190004/VOD-poster_原創05_飢渴的獅子.jpg" tvg-name="飢渴的獅子(1900)" group-title="4gtv",飢渴的獅子(1900)
 https://pkj99.github.io/demo/m3u8/4gtv/飢渴的獅子.1900.4gtv.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/xsmTpSwLrgx5cZo61mc2crmSVG9.jpg" tvg-name="狂殺令" group-title="隨意看",狂殺令
-https://vip.dytt-cine.com/20250525/25812_580606b7/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/gBsO7Sp3g1oOaxQ44pomsJLm7m7.jpg" tvg-name="附身" group-title="隨意看",附身
-https://vip.dytt-film.com/20250311/12117_e29b722e/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/kFb3vkC8pkPjEpAduLU1VX6tv3Z.jpg" tvg-name="橫跨西班牙" group-title="隨意看",橫跨西班牙
-https://svip.ryplay15.com/20250709/7833_8bb02213/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/1Hr475sST7e7PwWnMLTsbHJqml9.jpg" tvg-name="大肚和帕圖" group-title="隨意看",大肚和帕圖
-https://vip.ffzy-play6.com/20221105/4171_e82ee15a/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/tnnXiYVhmPPTK9TTy6V9M4k11lD.jpg" tvg-name="飆風特警隊" group-title="隨意看",飆風特警隊
-https://vip.dytt-kan.com/20250610/568_dd458505/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/gxdVMPlrqGmtnfuIfMOC8splMWZ.jpg" tvg-name="昆虫大戦争" group-title="隨意看",昆虫大戦争
-https://cdn.yzzy31-play.com/20260307/15802_52fb7387/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/o5A1YlMFExLfznyVEp3EQIxyclT.jpg" tvg-name="魔女瑪塔" group-title="隨意看",魔女瑪塔
-https://cdn1.ryplay1.com/20240907/7073_1c92b3b4/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/2Qwr28zmyZzUUUNNqoTNAYj1AVw.jpg" tvg-name="寻觅" group-title="隨意看",寻觅
-https://vip.dytt-live.com/20250320/553_f387624d/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/zA2WQpTkVE2GWJ37Qo2KEwGzL70.jpg" tvg-name="魔鬼剋星 未來世" group-title="隨意看",魔鬼剋星 未來世
-https://vip.dytt-kan.com/20250626/1362_a9be4c2a/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3WlAP1kenMpYFjlushv17kJGpGL.jpg" tvg-name="屍骨工廠" group-title="隨意看",屍骨工廠
-https://vip.ffzy-play7.com/20230227/16662_4a6cdaf0/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/71AUsPBhp0sirQI8sC8pmVcdno0.jpg" tvg-name="舒芙蕾" group-title="隨意看",舒芙蕾
-https://play.phimgood.com/20260720/29142_9d825897/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/vTYDpcX810F1AAKS8Mf6B7NjmDr.jpg" tvg-name="今日子と修一の場合" group-title="隨意看",今日子と修一の場合
-https://vip.ffzy-online1.com/20231021/43960_0b963eef/index.m3u8
-#EXTINF:-1 tvg-logo="https://ry-pic.com/upload/vod/20240830-1/c431c5dd8e30ee5cc1e9c0401eab8de9.jpg" tvg-name="危險關係2022法國" group-title="隨意看",危險關係2022法國
-https://cdn1.ryplay1.com/20240829/5157_1f0582ba/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.ffzy888.com/upload/vod/20230604-1/b3b963b8eb085837b50d3a4a7f4dbf6d.jpg" tvg-name="了卻殘生" group-title="隨意看",了卻殘生
-https://vip.ffzy-play7.com/20230603/25627_5fe3e97e/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/i1TD7aOVnCV9DV3lsQI5zsYmozE.jpg" tvg-name="單車失竊記" group-title="隨意看",單車失竊記
-https://cdn7.ryplay7.com/20240930/2769_2461a856/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/klZxjzWifkMGTF5GehFOnrZWZsE.jpg" tvg-name="每個月來訪一次的月經醬" group-title="隨意看",每個月來訪一次的月經醬
-https://vip.dytt-film.com/20250307/11760_95766753/index.m3u8
-#EXTINF:-1 tvg-logo="https://ry-pic.com/upload/vod/20240819-1/38615ae5a50c30bb869b0f2704cfc3b3.jpg" tvg-name="凱斯·哈林：街頭藝術男孩" group-title="隨意看",凱斯·哈林：街頭藝術男孩
-https://cdn1.ryplay1.com/20240818/2930_510d9f10/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/dbiixMVadBANBQnAtRVQAr5Xbw7.jpg" tvg-name="木棉袈裟" group-title="隨意看",木棉袈裟
-https://vip.dytt-live.com/20250521/6942_c236337b/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mae8ftYJFSkECxW3RFrYwtfankM.jpg" tvg-name="この国の空" group-title="隨意看",この国の空
-https://cdn7.ryplay7.com/20240915/461_ad2ff9d1/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/hh50ivlHgfI1YHBzceRvEqkJmyA.jpg" tvg-name="狂暴巨狼" group-title="隨意看",狂暴巨狼
-https://vip.dytt-film.com/20250120/727_fb89705a/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/moULWzZJgqxck4cffb8I5NJxLmq.jpg" tvg-name="熱血高校2" group-title="隨意看",熱血高校2
-https://vip.dytt-cine.com/20250305/5609_828c3938/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/skCCkT2wLwIv3w8gcLyhcT0cw2M.jpg" tvg-name="血腥蠟筆" group-title="隨意看",血腥蠟筆
-https://cdn1.ryplay1.com/20240822/3828_d2caecd0/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/9JiwRYj4uGtVFfhhu1Fo2DAIbry.jpg" tvg-name="偉大的夢想" group-title="隨意看",偉大的夢想
-https://vip.dytt-film.com/20250227/9480_6f4b7fd3/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/6ReixPFNYsPDFJmovfMF5DvrP59.jpg" tvg-name="蜘蛛巢城" group-title="隨意看",蜘蛛巢城
-https://vip.ffzy-play7.com/20230327/19937_05428921/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/oqsHDWIh26sJXz9Ua3lPQhUx3lK.jpg" tvg-name="浮光掠影：每個人心中的電影院" group-title="隨意看",浮光掠影：每個人心中的電影院
-https://vip.ffzy-play7.com/20230201/13001_8eeca17d/index.m3u8
-#EXTINF:-1 tvg-logo="https://vip.dytt-img.com/upload/vod/20250207-1/9e06a42f0bb346d68eaacc1f58cc7c2d.jpg" tvg-name="辣妹神探" group-title="隨意看",辣妹神探
-https://vip.dytt-film.com/20250125/2334_7e3b7a5b/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/ifTOf68iGmOwamRjtFMQXio9JSE.jpg" tvg-name="台北過手無暝無日" group-title="隨意看",台北過手無暝無日
-https://cdn1.ryplay1.com/20240824/4145_b2954d66/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/4Dp7vtFuTzb3iALzgBDxyZPzJBI.jpg" tvg-name="大笨象會上癮" group-title="隨意看",大笨象會上癮
-https://svip.ryplay15.com/20250520/2999_38514989/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/8GD2exH7nvgmPwVztBU0fyYR9Vf.jpg" tvg-name="烈愛重生" group-title="隨意看",烈愛重生
-https://vip.dytt-film.com/20250210/6069_55312eec/index.m3u8
-#EXTINF:-1 tvg-logo="https://pic3.yzzyimages.com/upload/vod/2024-10-04/202410041728035859.jpg" tvg-name="蒂姆·狄龍：這是你的國家" group-title="隨意看",蒂姆·狄龍：這是你的國家
-https://svip.high21-playback.com/20241004/39177_dfacab4f/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/amlcyPBYH9mcjGVNGPwR4tqnZRX.jpg" tvg-name="洛基續集" group-title="隨意看",洛基續集
-https://cdn7.ryplay7.com/20241005/3263_bea230e3/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/7oIoXzSEehH5rZ605InWVVWe9QT.jpg" tvg-name="我去哪兒？" group-title="隨意看",我去哪兒？
-https://vip.dytt-kan.com/20250710/2222_934b5358/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/vMyfPYVfgcJRqeDfQsFQrKQ9nNG.jpg" tvg-name="廚子戲子痞子" group-title="隨意看",廚子戲子痞子
-https://vip.dytt-film.com/20250208/5614_3a09a524/index.m3u8
-#EXTINF:-1 tvg-logo="https://vip.dytt-img.com/upload/vod/20260223-1/876197e3ccb01230a86670340229312b.webp" tvg-name="無法在你的臉上哭泣" group-title="隨意看",無法在你的臉上哭泣
-https://vip.dytt-tvs.com/20260223/12141_ae8bb42b/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/jTok2Pz5bMOJ9ODI2uWmriMIzy7.jpg" tvg-name="欲望迷宫" group-title="隨意看",欲望迷宫
-https://vip.dytt-live.com/20250318/173_f7e6c855/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/8WuIl0kDkNVOdoOcWqaZwVmwT8p.jpg" tvg-name="惡女訂製服" group-title="隨意看",惡女訂製服
-https://vip.dytt-film.com/20250123/1867_a19acd7d/index.m3u8
-#EXTINF:-1 tvg-logo="https://vip.dytt-img.com/upload/vod/20250309-1/0560aa92a8f77cb717a6c1a13293b9ee.jpg" tvg-name="夕靈傳說" group-title="隨意看",夕靈傳說
-https://vip.dytt-film.com/20250227/9650_1f490b64/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/sqhfUrPEeAlFf684FsVa8v1GYCD.jpg" tvg-name="匹諾曹：弦斷" group-title="隨意看",匹諾曹：弦斷
-https://vip.dytt-see.com/20260820/43021_c8dd7f06/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/83hlIpNTVGnD47IJQzsnUe76siX.jpg" tvg-name="偷心響叮噹" group-title="隨意看",偷心響叮噹
-https://vip.dytt-cine.com/20251126/62881_8b04eba7/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/cHK1MvLjYghizyGpJMIq1cCCz3r.jpg" tvg-name="三界寻龙记" group-title="隨意看",三界寻龙记
-https://vip.dytt-film.com/20250205/4828_de3f712d/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/qZsA9Qec44amt3jJLvvNrX4nqSc.jpg" tvg-name="大老婆的瘋狂反擊" group-title="隨意看",大老婆的瘋狂反擊
-https://svip.ryplay15.com/20250708/7679_87a07725/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/sVDzIqZL4uF8XFilc0txc2vcT9T.jpg" tvg-name="洛瑞&火柴男人" group-title="隨意看",洛瑞&火柴男人
-https://vip.dytt-kan.com/20250907/5372_e7a0ac72/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/g0s3EAkw8vZ0FDeOx7KsW530vga.jpg" tvg-name="禁地之青衣玉罗" group-title="隨意看",禁地之青衣玉罗
-https://vip.dytt-film.com/20250207/5494_85f33757/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/wiSjK49CmWpXvIxLjYv8mPmZMwI.jpg" tvg-name="戰狼傳說" group-title="隨意看",戰狼傳說
-https://vip.dytt-film.com/20250304/10896_5c0e95e1/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/17QRCzQFqW4PLfaAJH9oxmqn4aB.jpg" tvg-name="借命人" group-title="隨意看",借命人
-https://vip.dytt-live.com/20250501/5390_4e5046fc/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/t7knOLmL6r5bMifKMvgYJQ7MQel.jpg" tvg-name="人間の條件　第３部望郷篇／第４部戦雲篇" group-title="隨意看",人間の條件　第３部望郷篇／第４部戦雲篇
-https://vip.ffzy-online1.com/20230513/38757_6ce15e64/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/fH9ze51RlYmbdMjO8csrfCb32TW.jpg" tvg-name="花牌情缘 ：下之句" group-title="隨意看",花牌情缘 ：下之句
-https://vip.dytt-live.com/20250322/848_362e80d4/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/q4x7oxC65tuxA3lCMBKJ0fb1aZ8.jpg" tvg-name="超能公主" group-title="隨意看",超能公主
-https://vip.dytt-live.com/20250406/3467_2a271795/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/k6VnN5levI696DTcDhjjy1cNNOy.jpg" tvg-name="超級經理人" group-title="隨意看",超級經理人
-https://vip.dytt-live.com/20250321/615_58d4d1e7/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/sDoEWzMmFcw1ulcls6DlC4Gv8im.jpg" tvg-name="美麗密令" group-title="隨意看",美麗密令
+https://vip.dytt-live.com/20250326/1951_6a508a60/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/giooyb8azHrgbwqWUWCn7QhIBBS.jpg" tvg-name="靈犬賓果" group-title="隨意看",靈犬賓果
+https://vip.ffzy-online1.com/20230331/34082_ba20f62a/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mAsG4qwbR2NCj5NsMrnaUR5HvDw.jpg" tvg-name="水男孩" group-title="隨意看",水男孩
+https://cdn7.ryplay7.com/20250617/14435_5d476a12/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/cR6efMCuCnNwOYwNWaZIB9OtuFc.jpg" tvg-name="三家巷" group-title="隨意看",三家巷
+https://vip.dytt-film.com/20250314/13240_23d6c296/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/fYUo1FMhLwBmLlPHWABzdDPAeSt.jpg" tvg-name="嚦咕嚦咕新年財" group-title="隨意看",嚦咕嚦咕新年財
+https://cdn7.ryplay7.com/20241210/7806_3a459729/index.m3u8
+#EXTINF:-1 tvg-logo="https://vip.dytt-img.com/upload/vod/20250511-1/4e5ded30311d60167b6b6f2d270d26cf.jpg" tvg-name="值得懷念的青春" group-title="隨意看",值得懷念的青春
+https://vip.dytt-live.com/20250510/6286_caa14554/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/6KL3hV9reNlbV9fDG7pjagTrjLS.jpg" tvg-name="聊斋残卷之六道天书" group-title="隨意看",聊斋残卷之六道天书
+https://vip.dytt-film.com/20250121/1080_731c83db/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/A8XgZE8CsHiYN243MEd07GLCep.jpg" tvg-name="公主鬧雙包" group-title="隨意看",公主鬧雙包
+https://vip.dytt-kan.com/20251017/8363_e6ed5dac/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/v1QyMNUpbWJwrU0OlI3uLivrENZ.jpg" tvg-name="寶萊塢熒幕女傑" group-title="隨意看",寶萊塢熒幕女傑
+https://vip.ffzy-online1.com/20230715/42271_d44a037c/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/4Fsm7fkCre8pf6bDmnbNyx05qFv.jpg" tvg-name="夢二 愛のとばしり" group-title="隨意看",夢二 愛のとばしり
+https://vip.ffzy-play7.com/20230321/19326_e49cddf2/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/8omwFmJNyHJN0ozZVRCfLHfQVGB.jpg" tvg-name="有希望的男人" group-title="隨意看",有希望的男人
+https://cdn7.ryplay7.com/20240921/1455_e51cba3d/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/c1tBdCMeYt9ZqJ4G79clE9iK9Ku.jpg" tvg-name="最酷的一天" group-title="隨意看",最酷的一天
+https://vip.dytt-kan.com/20251117/10568_0fe50089/index.m3u8
+#EXTINF:-1 tvg-logo="https://vip.dytt-img.com/upload/vod/20250324-1/19fc3ea1f4ad76bd3e2720c23c816f37.jpg" tvg-name="危險的停車場" group-title="隨意看",危險的停車場
+https://vip.dytt-live.com/20250320/332_c042f4db/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/vX3h7Tqcs1curRl45RHbucfiHRu.jpg" tvg-name="無名火" group-title="隨意看",無名火
+https://vip.dytt-kan.com/20250812/3458_e3ea3396/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/amRUHHflkZsbcvRnfJN9ZKxv8R3.jpg" tvg-name="火星的孩子" group-title="隨意看",火星的孩子
+https://vip.ffzy-play7.com/20230410/21931_482611d2/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.ffzy888.com/upload/vod/20230823-1/13a04925bbe03fef3fcdf1bc5feefaec.jpg" tvg-name="姚喆游擊大青山" group-title="隨意看",姚喆游擊大青山
+https://vip.ffzy-online1.com/20230822/42970_21177ebf/index.m3u8
+#EXTINF:-1 tvg-logo="https://ps.ryzypics.com/upload/vod/20250426-1/e7db90336af498a639487aa734be43fd.webp" tvg-name="情定三生2009" group-title="隨意看",情定三生2009
+https://svip.ryplay15.com/20250426/574_27cc81db/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/zJNgcY1gL0QFwJOPvs5IRCYz7AZ.jpg" tvg-name="神探伍士德" group-title="隨意看",神探伍士德
+https://vip.dytt-film.com/20250307/11759_25926f52/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/87Te7p1vRoMzWbCUJ8q6HJAtRpb.jpg" tvg-name="生死拍档" group-title="隨意看",生死拍档
+https://vip.dytt-film.com/20250303/10266_0634ac71/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/xRqCkGHiT3j9UBl5uruMhInCEGP.jpg" tvg-name="消失的人" group-title="隨意看",消失的人
+https://svip.ryplay14.com/20260731/17695_eb727abd/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/AdQayStxarHJFwbJigsGuKyBoqo.jpg" tvg-name="影王少帅的女长官" group-title="隨意看",影王少帅的女长官
+https://vip.dytt-film.com/20250206/4978_10ff0b5e/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/9D9MK5eq7BOsRMMnrPV8Jh387Q9.jpg" tvg-name="柏林諜戰" group-title="隨意看",柏林諜戰
+https://cdn7.ryplay7.com/20241011/3575_14ef8ecf/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3ib8zYmUr8gVrjfgHP2TQ7DPqre.jpg" tvg-name="無賴速成班" group-title="隨意看",無賴速成班
+https://vip.dytt-kan.com/20250722/2677_e97c864e/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/iK5yQ6EScSiscB9Rae0tT6dy61W.jpg" tvg-name="嘻哈反叛者" group-title="隨意看",嘻哈反叛者
+https://vip.dytt-cine.com/20250522/25624_69fc366f/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/bC6glyLcBIsG0tEBE2QQlDTPoSh.jpg" tvg-name="1999年の夏休み" group-title="隨意看",1999年の夏休み
+https://vip.ffzy-play7.com/20230208/13786_5fcbd752/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/o9DRV8FfyFWcqv8ithMpSdL1cQd.jpg" tvg-name="引爆點" group-title="隨意看",引爆點
+https://vip.ffzy-play7.com/20230317/18455_d747b930/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/ypj2JwAN4vWcc4zSqFCTgUwMbJV.jpg" tvg-name="平安夜，殺人夜" group-title="隨意看",平安夜，殺人夜
 https://vip.dytt-tvs.com/20260129/10661_ef2f8301/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/aoiia3MAluPguGl0ZkxBF2yi8VB.jpg" tvg-name="超蛙战士之威武教官" group-title="隨意看",超蛙战士之威武教官
+https://vip.dytt-film.com/20250212/6452_2fcd5cf1/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/5PInfiCqTmgQPSCndlfhL75TBZE.jpg" tvg-name="惡靈旋律" group-title="隨意看",惡靈旋律
+https://vip.ffzy-play7.com/20230219/15408_c8e00e0e/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.ffzy888.com/upload/vod/20230317-1/517c9f94dd1e63cfac4ab5fc1b2dfb95.jpg" tvg-name="歌唱的屠夫" group-title="隨意看",歌唱的屠夫
+https://vip.ffzy-play7.com/20230316/18311_582df545/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/uCVLNKn5uJiLH1vt72XtxRkiEHA.jpg" tvg-name="倭寇的蹤迹" group-title="隨意看",倭寇的蹤迹
+https://svip.ryplay15.com/20250508/1777_cc338581/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/hCVKOvckHFOu65gqJv3gIR3hVGr.jpg" tvg-name="老炮敢死队" group-title="隨意看",老炮敢死队
+https://vip.dytt-live.com/20250403/3331_0a2a51da/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/jXnH54093KYv94iYTaj2LOKs4RA.jpg" tvg-name="目击者" group-title="隨意看",目击者
+https://vip.dytt-live.com/20250326/1978_405e2890/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/aJWQNUUHVcI7kvlVdUzPS9J8XHt.jpg" tvg-name="浴火英雄" group-title="隨意看",浴火英雄
+https://vip.dytt-film.com/20250307/11479_738a4e94/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/zVvOHOz5848dZ5x7mGqxBWzsPmS.jpg" tvg-name="書寫人生" group-title="隨意看",書寫人生
+https://vip.ffzy-play7.com/20221103/1301_ca3012a2/index.m3u8
+#EXTINF:-1 tvg-logo="https://pic3.yzzyimg.online/upload/vod/2026-07-17/202607171784267689.jpg" tvg-name="郎心似刃" group-title="隨意看",郎心似刃
+https://cdn.yzzy28-play.com/20260717/32507_a792113b/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/74ylSIoFhOWDX5797jTSj0EcOf1.jpg" tvg-name="馬尾藻海的奇蹟" group-title="隨意看",馬尾藻海的奇蹟
+https://cdn1.ryplay1.com/20240827/4688_bc98aca1/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.ffzy888.com/upload/vod/20250712-1/a3f1fcfa29e7e4ed5435484b0b13ab00.jpg" tvg-name="幽靈殺手(日影)" group-title="隨意看",幽靈殺手(日影)
+https://vip.ffzy-plays.com/20250712/43034_9b56450a/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/1m10QitDjpbZgFP1syXgVOv2pH7.jpg" tvg-name="壞種" group-title="隨意看",壞種
+https://vip.dytt-kan.com/20250926/6349_8c514936/index.m3u8
+#EXTINF:-1 tvg-logo="https://vip.dytt-img.com/upload/vod/20250203-1/41e5defc7ba5601ebcd9ea3ce446de4f.jpg" tvg-name="心密碼" group-title="隨意看",心密碼
+https://vip.dytt-film.com/20250122/1586_8f19793b/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/Aund2CViBqeHcfzhbX8PyHGJd7L.jpg" tvg-name="恐怖电影院" group-title="隨意看",恐怖电影院
+https://vip.dytt-film.com/20250220/8050_b0285cbf/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/7DRvRTcOq0Al5o7MVlPkR5ZGRYP.jpg" tvg-name="龍蝦刑警" group-title="隨意看",龍蝦刑警
+https://vip.dytt-film.com/20250206/5101_48f7d304/index.m3u8
+#EXTINF:-1 tvg-logo="https://vip.dytt-img.com/upload/vod/20250414-1/a4d8184bc6cfa7986690e85162b49a6c.jpg" tvg-name="我的功夫夢" group-title="隨意看",我的功夫夢
+https://vip.dytt-film.com/20250205/4865_d91caca7/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/xe27J4fgelNOWnScpPHWCUQa9MK.jpg" tvg-name="男はつらいよ 寅次郎物語" group-title="隨意看",男はつらいよ 寅次郎物語
+https://vip.dytt-kan.com/20250626/1443_8fb5f8be/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/yqiruEqL0j6UEnwf36gIJlSOfVv.jpg" tvg-name="天倫奇蹟" group-title="隨意看",天倫奇蹟
+https://cdn1.ryplay1.com/20240820/3355_b74c4d30/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/1vgtCoBbBzeoW78g8fHT4EekoM2.jpg" tvg-name="人類削減計劃" group-title="隨意看",人類削減計劃
+https://vip.dytt-film.com/20250226/9325_a7968b43/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/nHM2gJJpFbiBpRNBel7u6noAc6L.jpg" tvg-name="惡劣天氣" group-title="隨意看",惡劣天氣
+https://vip.ffzy-play7.com/20230407/21442_c0b5626a/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/8ggIOoCzt8xT2ePl8DdlRtXgcOh.jpg" tvg-name="失去的週末" group-title="隨意看",失去的週末
+https://vip.ffzy-play7.com/20230329/20291_ac3ebb08/index.m3u8
+#EXTINF:-1 tvg-logo="https://pic3.yzzyimg.online/upload/vod/2026-10-25/202610251792857695.jpg" tvg-name="四友游得州" group-title="隨意看",四友游得州
+https://player.yzzy37-play.vip/20261025/1366_6a5889bb/index.m3u8
+#EXTINF:-1 tvg-logo="https://ry-pic.com/upload/vod/20240815-1/d6dfdc4bbba08ce980252fb6e6d2ba30.jpg" tvg-name="那些年，我們一起追的女孩泰國版" group-title="隨意看",那些年，我們一起追的女孩泰國版
+https://cdn1.ryplay1.com/20240812/1949_f9dfef4d/index.m3u8
