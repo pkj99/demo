@@ -145,6 +145,8 @@ http://192.168.1.249:5053/drama/vod86780-000002M001.m3u8
 http://192.168.1.249:5053/drama/vod86945-000005M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/86883-000000-762181.jpg" tvg-name="她似巫山" group-title="2026",她似巫山
 http://192.168.1.249:5053/drama/vod86883-000008M001.m3u8
+#EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/86290-000000-753596.jpg" tvg-name="不能错过的只有你2" group-title="2026",不能错过的只有你2
+http://192.168.1.249:5053/movie/vod86290-000000M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/76555-000000-658484.jpg" tvg-name="佔有姜西" group-title="2025",佔有姜西
 http://192.168.1.249:5053/drama/vod76555-000001M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/76398-000000-657622.jpg" tvg-name="180天重啟計劃" group-title="2025",180天重啟計劃
@@ -2363,6 +2365,10 @@ http://192.168.1.249:5053/movie/vod60868-000000M001.m3u8
 http://192.168.1.249:5053/movie/vod60867-000000M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/86284-000000-753598.jpg" tvg-name="邊境迷途" group-title="2022",邊境迷途
 http://192.168.1.249:5053/movie/vod86284-000000M001.m3u8
+#EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/59772-000000-521724.jpg" tvg-name="小獅子王" group-title="2022",小獅子王
+http://192.168.1.249:5053/movie/vod59772-000000M001.m3u8
+#EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/86288-000000-753600.jpg" tvg-name="翻轉人生：查理沃克" group-title="2022",翻轉人生：查理沃克
+http://192.168.1.249:5053/movie/vod86288-000000M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/60231-000000-526396.jpg" tvg-name="宮心計" group-title="2021",宮心計
 http://192.168.1.249:5053/movie/vod60231-000000M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/57847-000000-510144.jpg" tvg-name="尋人啟弒" group-title="2021",尋人啟弒
@@ -2823,6 +2829,10 @@ http://192.168.1.249:5053/movie/vod53345-000000M001.m3u8
 http://192.168.1.249:5053/movie/vod59042-000000M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/56757-000000-503033.jpg" tvg-name="好好說再見" group-title="2021",好好說再見
 http://192.168.1.249:5053/movie/vod56757-000000M001.m3u8
+#EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/59702-000000-522561.jpg" tvg-name="尋找聖誕天使" group-title="2021",尋找聖誕天使
+http://192.168.1.249:5053/movie/vod59702-000000M001.m3u8
+#EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/50439-000000-454622.jpg" tvg-name="私慾帳號" group-title="2021",私慾帳號
+http://192.168.1.249:5053/movie/vod50439-000000M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/71689-000000-618271.jpg" tvg-name="我的性愛玩偶" group-title="2020",我的性愛玩偶
 http://192.168.1.249:5053/movie/vod71689-000000M001.m3u8
 #EXTINF:-1 tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/75099-000000-647694.jpg" tvg-name="消失的75天" group-title="2020",消失的75天

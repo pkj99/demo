@@ -1,4 +1,6 @@
 #EXTM3U url-tvg="http://epg.51zmt.top:8000/e.xml"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/msr4CU48VrpuKwG3WvbhLf8tRZW.jpg" tvg-name="復仇者聯盟：末日崛起" group-title="2026",復仇者聯盟：末日崛起
+https://setup.ffzy-ting.com/20261222/49155_119ce5d7/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mK1SLjLhS3kR94PjjervjDOMYxR.jpg" tvg-name="制裁者：最後一擊" group-title="2026",制裁者：最後一擊
 https://play.phimgood.com/20260513/26738_423e44c6/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/t9mlOaf4ismhvKVMSXNJBTL3Wvh.jpg" tvg-name="驚奇4超人：第一步" group-title="2025",驚奇4超人：第一步
@@ -62,7 +64,7 @@ https://vip.dytt-live.com/20250428/5140_5ef99d16/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/8WcPeHnk8rHByF6KUy3lqQStez3.jpg" tvg-name="蟻人與黃蜂女" group-title="2018",蟻人與黃蜂女
 https://vip.dytt-cine.com/20250531/27525_1a0f5365/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/oK7IP8Yx4pTgZSFE8RD74pwlJtW.jpg" tvg-name="復仇者聯盟：無限之戰" group-title="2018",復仇者聯盟：無限之戰
-https://vip.dytt-kan.com/20250615/739_df263d99/index.m3u8
+https://svip.dyttai.com/20250615/739_df263d99/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/6u3aQmsLzyVJxI4T0OtPsMm2f4c.jpg" tvg-name="黑豹" group-title="2018",黑豹
 https://vip.dytt-cine.com/20250601/27701_8ab0af45/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/hcE3W9QWPX84PU1fUEeVSZWj85b.jpg" tvg-name="雷神索爾 3：諸神黃昏" group-title="2017",雷神索爾 3：諸神黃昏
